@@ -14,7 +14,6 @@ const env = {
     messagingSenderId: process.env.FIREBASE_MESSAGING_SENDER_ID ?? '',
     storageBucket: process.env.FIREBASE_STORAGE_BUCKET ?? '',
   },
-  sentryDsn: process.env.SENTRY_DSN ?? '',
   easProjectId: process.env.EAS_PROJECT_ID ?? '',
 };
 
@@ -52,13 +51,6 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     ],
     'expo-notifications',
     'expo-updates',
-    [
-      '@sentry/react-native/expo',
-      {
-        organization: process.env.SENTRY_ORG ?? '',
-        project: process.env.SENTRY_PROJECT ?? '',
-      },
-    ],
   ],
   extra: {
     ...env,

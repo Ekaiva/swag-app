@@ -8,7 +8,6 @@ export interface FirebaseConfig {
 
 export interface AppExtra {
   firebase: FirebaseConfig;
-  sentryDsn: string;
   easProjectId: string;
   logoUrl: string;
 }
